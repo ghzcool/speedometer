@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">Procurando GPS</string>
+    <string name="gps_off">Localização desativada</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">Iniciar percurso</string>
+    <string name="action_stop_trip">Encerrar percurso</string>
+    <string name="recording_badge">Gravando</string>
+
+    <string name="trips_title">Percursos</string>
+    <string name="trips_empty_title">Ainda não há percursos</string>
+    <string name="trips_empty_hint">Toque em «Iniciar percurso» para gravar a sua primeira rota.</string>
+    <string name="trips_close">Fechar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="delete_title">Excluir este percurso?</string>
+    <string name="delete_message">A rota e todos os dados do percurso serão excluídos permanentemente.</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_back">Voltar</string>
+    <string name="trip_points">%1$d pontos</string>
+
+    <string name="details_title">Percurso</string>
+    <string name="stat_distance">Distância</string>
+    <string name="stat_duration">Duração</string>
+    <string name="stat_avg_speed">Velocidade média</string>
+    <string name="stat_max_speed">Velocidade máxima</string>
+    <string name="stat_moving_time">Tempo em movimento</string>
+    <string name="stat_stopped_time">Tempo parado</string>
+    <string name="chart_title">Velocidade</string>
+
+    <string name="export_gpx">Exportar GPX</string>
+    <string name="export_share_title">Compartilhar rota</string>
+    <string name="export_save">Salvar em arquivo</string>
+    <string name="export_share">Compartilhar</string>
+    <string name="export_saved">GPX salvo</string>
+    <string name="export_failed">Não foi possível exportar a rota</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">É necessário acesso à localização</string>
+    <string name="permission_message">O velocímetro mede a velocidade e grava a sua rota usando o GPS. Sem acesso à localização, ele não pode funcionar.</string>
+    <string name="permission_grant">Permitir localização</string>
+    <string name="permission_settings">Abrir configurações</string>
+    <string name="location_off_message">Ative os serviços de localização no dispositivo para medir a velocidade.</string>
+    <string name="permission_denied_message">O acesso à localização está bloqueado. Ative-o para o Speedometer nas configurações do sistema.</string>
+
+    <string name="notification_channel_live">Velocímetro</string>
+    <string name="notification_channel_trip">Gravação de percurso</string>
+    <string name="notification_live_title">O velocímetro está em execução</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">Aguardando GPS</string>
+    <string name="notification_trip_title">Gravando percurso</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">Aguardando GPS · %1$s km</string>
+    <string name="notification_action_stop">Encerrar</string>
+    <string name="notification_trip_saved">Percurso salvo</string>
+
+    <string name="error_location_permission">É necessária permissão de localização</string>
+    <string name="error_location_unavailable">A localização não está disponível</string>
+    <string name="error_save_trip">Não foi possível salvar o percurso</string>
+    <string name="error_no_gps_data">Percurso não salvo: sem dados de GPS</string>
+
+    <string name="demo_add">Adicionar percurso de demonstração</string>
+    <string name="demo_added">Percurso de demonstração adicionado</string>
+    <string name="demo_failed">Não foi possível adicionar o percurso de demonstração</string>
+
+    <string name="action_settings">Configurações</string>
+    <string name="speed_max">máx %1$d</string>
+    <string name="chart_no_data">Sem dados de velocidade</string>
+</resources>

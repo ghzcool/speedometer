@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">GPS aranıyor</string>
+    <string name="gps_off">Konum kapalı</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">Sürüşü başlat</string>
+    <string name="action_stop_trip">Sürüşü bitir</string>
+    <string name="recording_badge">Kayıt sürüyor</string>
+
+    <string name="trips_title">Sürüşler</string>
+    <string name="trips_empty_title">Henüz sürüş yok</string>
+    <string name="trips_empty_hint">İlk rotanızı kaydetmek için “Sürüşü başlat”a dokunun.</string>
+    <string name="trips_close">Kapat</string>
+    <string name="action_delete">Sil</string>
+    <string name="delete_title">Bu sürüş silinsin mi?</string>
+    <string name="delete_message">Rota ve tüm sürüş verileri kalıcı olarak silinecek.</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_back">Geri</string>
+    <string name="trip_points">%1$d nokta</string>
+
+    <string name="details_title">Sürüş</string>
+    <string name="stat_distance">Mesafe</string>
+    <string name="stat_duration">Süre</string>
+    <string name="stat_avg_speed">Ortalama hız</string>
+    <string name="stat_max_speed">Maks. hız</string>
+    <string name="stat_moving_time">Hareket süresi</string>
+    <string name="stat_stopped_time">Durma süresi</string>
+    <string name="chart_title">Hız</string>
+
+    <string name="export_gpx">GPX olarak dışa aktar</string>
+    <string name="export_share_title">Rotayı paylaş</string>
+    <string name="export_save">Dosyaya kaydet</string>
+    <string name="export_share">Paylaş</string>
+    <string name="export_saved">GPX kaydedildi</string>
+    <string name="export_failed">Rota dışa aktarılamadı</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">Konum izni gerekli</string>
+    <string name="permission_message">Hız göstergesi GPS ile hızınızı ölçer ve rotanızı kaydeder. Konum izni olmadan çalışamaz.</string>
+    <string name="permission_grant">Konuma izin ver</string>
+    <string name="permission_settings">Ayarları aç</string>
+    <string name="location_off_message">Hızı ölçmek için cihazınızda konum hizmetlerini açın.</string>
+    <string name="permission_denied_message">Konum izni verilmedi. Sistem ayarlarından Speedometer için etkinleştirin.</string>
+
+    <string name="notification_channel_live">Hız göstergesi</string>
+    <string name="notification_channel_trip">Sürüş kaydı</string>
+    <string name="notification_live_title">Hız göstergesi çalışıyor</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">GPS bekleniyor</string>
+    <string name="notification_trip_title">Sürüş kaydediliyor</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">GPS bekleniyor · %1$s km</string>
+    <string name="notification_action_stop">Bitir</string>
+    <string name="notification_trip_saved">Sürüş kaydedildi</string>
+
+    <string name="error_location_permission">Konum izni gerekiyor</string>
+    <string name="error_location_unavailable">Konum kullanılamıyor</string>
+    <string name="error_save_trip">Sürüş kaydedilemedi</string>
+    <string name="error_no_gps_data">Sürüş kaydedilmedi: GPS verisi yok</string>
+
+    <string name="demo_add">Demo sürüş ekle</string>
+    <string name="demo_added">Demo sürüş eklendi</string>
+    <string name="demo_failed">Demo sürüş eklenemedi</string>
+
+    <string name="action_settings">Ayarlar</string>
+    <string name="speed_max">maks. %1$d</string>
+    <string name="chart_no_data">Hız verisi yok</string>
+</resources>

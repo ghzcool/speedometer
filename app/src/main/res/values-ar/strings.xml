@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">كم/س</string>
+    <string name="unit_km">كم</string>
+    <string name="unit_m">م</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">جارٍ البحث عن GPS</string>
+    <string name="gps_off">الموقع مغلق</string>
+    <string name="gps_accuracy">±%1$d م</string>
+
+    <string name="action_start_trip">بدء الرحلة</string>
+    <string name="action_stop_trip">إنهاء الرحلة</string>
+    <string name="recording_badge">جارٍ التسجيل</string>
+
+    <string name="trips_title">الرحلات</string>
+    <string name="trips_empty_title">لا توجد رحلات بعد</string>
+    <string name="trips_empty_hint">اضغط “بدء الرحلة” لتسجيل مسارك الأول.</string>
+    <string name="trips_close">إغلاق</string>
+    <string name="action_delete">حذف</string>
+    <string name="delete_title">حذف هذه الرحلة؟</string>
+    <string name="delete_message">سيُحذف المسار وكل بيانات الرحلة نهائيًا.</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_back">رجوع</string>
+    <string name="trip_points">%1$d نقطة</string>
+
+    <string name="details_title">رحلة</string>
+    <string name="stat_distance">المسافة</string>
+    <string name="stat_duration">المدة</string>
+    <string name="stat_avg_speed">متوسط السرعة</string>
+    <string name="stat_max_speed">أعلى سرعة</string>
+    <string name="stat_moving_time">وقت الحركة</string>
+    <string name="stat_stopped_time">وقت التوقف</string>
+    <string name="chart_title">السرعة</string>
+
+    <string name="export_gpx">تصدير GPX</string>
+    <string name="export_share_title">مشاركة المسار</string>
+    <string name="export_save">حفظ في ملف</string>
+    <string name="export_share">مشاركة</string>
+    <string name="export_saved">تم حفظ GPX</string>
+    <string name="export_failed">تعذّر تصدير المسار</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">يلزم الوصول إلى الموقع</string>
+    <string name="permission_message">يقيس عداد السرعة السرعة ويسجّل مسارك عبر GPS. لا يعمل بدون الوصول إلى الموقع.</string>
+    <string name="permission_grant">السماح بالموقع</string>
+    <string name="permission_settings">فتح الإعدادات</string>
+    <string name="location_off_message">شغّل خدمات الموقع على جهازك لقياس السرعة.</string>
+    <string name="permission_denied_message">تم رفض الوصول إلى الموقع. فعّله لتطبيق Speedometer في إعدادات النظام.</string>
+
+    <string name="notification_channel_live">عداد السرعة</string>
+    <string name="notification_channel_trip">تسجيل الرحلة</string>
+    <string name="notification_live_title">عداد السرعة يعمل</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">في انتظار GPS</string>
+    <string name="notification_trip_title">جارٍ تسجيل الرحلة</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">في انتظار GPS · %1$s km</string>
+    <string name="notification_action_stop">إنهاء</string>
+    <string name="notification_trip_saved">تم حفظ الرحلة</string>
+
+    <string name="error_location_permission">إذن الموقع مطلوب</string>
+    <string name="error_location_unavailable">الموقع غير متاح</string>
+    <string name="error_save_trip">تعذّر حفظ الرحلة</string>
+    <string name="error_no_gps_data">لم تُحفظ الرحلة: لا توجد بيانات GPS</string>
+
+    <string name="demo_add">إضافة رحلة تجريبية</string>
+    <string name="demo_added">تمت إضافة رحلة تجريبية</string>
+    <string name="demo_failed">تعذّر إضافة الرحلة التجريبية</string>
+
+    <string name="action_settings">الإعدادات</string>
+    <string name="speed_max">الحد الأقصى %1$d</string>
+    <string name="chart_no_data">لا توجد بيانات سرعة</string>
+</resources>

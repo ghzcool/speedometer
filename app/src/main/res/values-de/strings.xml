@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">GPS wird gesucht</string>
+    <string name="gps_off">Standort ist aus</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">Fahrt starten</string>
+    <string name="action_stop_trip">Fahrt beenden</string>
+    <string name="recording_badge">Aufzeichnung</string>
+
+    <string name="trips_title">Fahrten</string>
+    <string name="trips_empty_title">Noch keine Fahrten</string>
+    <string name="trips_empty_hint">Tippe auf „Fahrt starten“, um deine erste Route aufzuzeichnen.</string>
+    <string name="trips_close">Schließen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="delete_title">Diese Fahrt löschen?</string>
+    <string name="delete_message">Die Route und alle Fahrtdaten werden dauerhaft gelöscht.</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_back">Zurück</string>
+    <string name="trip_points">%1$d Punkte</string>
+
+    <string name="details_title">Fahrt</string>
+    <string name="stat_distance">Distanz</string>
+    <string name="stat_duration">Dauer</string>
+    <string name="stat_avg_speed">Ø Geschwindigkeit</string>
+    <string name="stat_max_speed">Max. Geschwindigkeit</string>
+    <string name="stat_moving_time">Fahrzeit</string>
+    <string name="stat_stopped_time">Standzeit</string>
+    <string name="chart_title">Geschwindigkeit</string>
+
+    <string name="export_gpx">GPX exportieren</string>
+    <string name="export_share_title">Route teilen</string>
+    <string name="export_save">In Datei speichern</string>
+    <string name="export_share">Teilen</string>
+    <string name="export_saved">GPX gespeichert</string>
+    <string name="export_failed">Route konnte nicht exportiert werden</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">Standortzugriff erforderlich</string>
+    <string name="permission_message">Das Speedometer misst die Geschwindigkeit und zeichnet deine Route per GPS auf. Ohne Standortzugriff funktioniert es nicht.</string>
+    <string name="permission_grant">Standort erlauben</string>
+    <string name="permission_settings">Einstellungen öffnen</string>
+    <string name="location_off_message">Aktiviere die Ortungsdienste auf deinem Gerät, um die Geschwindigkeit zu messen.</string>
+    <string name="permission_denied_message">Der Standortzugriff ist gesperrt. Erlaube ihn für Speedometer in den Systemeinstellungen.</string>
+
+    <string name="notification_channel_live">Speedometer</string>
+    <string name="notification_channel_trip">Fahrtaufzeichnung</string>
+    <string name="notification_live_title">Speedometer läuft</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">Warte auf GPS</string>
+    <string name="notification_trip_title">Fahrt wird aufgezeichnet</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">Warte auf GPS · %1$s km</string>
+    <string name="notification_action_stop">Beenden</string>
+    <string name="notification_trip_saved">Fahrt gespeichert</string>
+
+    <string name="error_location_permission">Standortberechtigung erforderlich</string>
+    <string name="error_location_unavailable">Standort ist nicht verfügbar</string>
+    <string name="error_save_trip">Fahrt konnte nicht gespeichert werden</string>
+    <string name="error_no_gps_data">Fahrt nicht gespeichert: keine GPS-Daten</string>
+
+    <string name="demo_add">Demofahrt hinzufügen</string>
+    <string name="demo_added">Demofahrt hinzugefügt</string>
+    <string name="demo_failed">Demofahrt konnte nicht hinzugefügt werden</string>
+
+    <string name="action_settings">Einstellungen</string>
+    <string name="speed_max">max. %1$d</string>
+    <string name="chart_no_data">Keine Geschwindigkeitsdaten</string>
+</resources>

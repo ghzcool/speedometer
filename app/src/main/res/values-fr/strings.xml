@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">Recherche du GPS</string>
+    <string name="gps_off">Localisation désactivée</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">Démarrer le trajet</string>
+    <string name="action_stop_trip">Terminer le trajet</string>
+    <string name="recording_badge">Enregistrement</string>
+
+    <string name="trips_title">Trajets</string>
+    <string name="trips_empty_title">Aucun trajet pour l’instant</string>
+    <string name="trips_empty_hint">Appuyez sur « Démarrer le trajet » pour enregistrer votre premier parcours.</string>
+    <string name="trips_close">Fermer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="delete_title">Supprimer ce trajet ?</string>
+    <string name="delete_message">Le parcours et toutes les données du trajet seront supprimés définitivement.</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_back">Retour</string>
+    <string name="trip_points">%1$d points</string>
+
+    <string name="details_title">Trajet</string>
+    <string name="stat_distance">Distance</string>
+    <string name="stat_duration">Durée</string>
+    <string name="stat_avg_speed">Vitesse moyenne</string>
+    <string name="stat_max_speed">Vitesse maximale</string>
+    <string name="stat_moving_time">Temps en mouvement</string>
+    <string name="stat_stopped_time">Temps à l’arrêt</string>
+    <string name="chart_title">Vitesse</string>
+
+    <string name="export_gpx">Exporter GPX</string>
+    <string name="export_share_title">Partager le parcours</string>
+    <string name="export_save">Enregistrer dans un fichier</string>
+    <string name="export_share">Partager</string>
+    <string name="export_saved">GPX enregistré</string>
+    <string name="export_failed">Impossible d’exporter le parcours</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">Accès à la localisation requis</string>
+    <string name="permission_message">Le compteur de vitesse mesure la vitesse et enregistre votre parcours via le GPS. Sans accès à la localisation, il ne peut pas fonctionner.</string>
+    <string name="permission_grant">Autoriser la localisation</string>
+    <string name="permission_settings">Ouvrir les réglages</string>
+    <string name="location_off_message">Activez les services de localisation sur votre appareil pour mesurer la vitesse.</string>
+    <string name="permission_denied_message">L’accès à la localisation est refusé. Autorisez-le pour Speedometer dans les réglages système.</string>
+
+    <string name="notification_channel_live">Compteur de vitesse</string>
+    <string name="notification_channel_trip">Enregistrement du trajet</string>
+    <string name="notification_live_title">Le compteur de vitesse fonctionne</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">En attente du GPS</string>
+    <string name="notification_trip_title">Enregistrement du trajet</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">En attente du GPS · %1$s km</string>
+    <string name="notification_action_stop">Terminer</string>
+    <string name="notification_trip_saved">Trajet enregistré</string>
+
+    <string name="error_location_permission">Autorisation de localisation requise</string>
+    <string name="error_location_unavailable">Localisation indisponible</string>
+    <string name="error_save_trip">Impossible d’enregistrer le trajet</string>
+    <string name="error_no_gps_data">Trajet non enregistré : aucune donnée GPS</string>
+
+    <string name="demo_add">Ajouter un trajet de démo</string>
+    <string name="demo_added">Trajet de démo ajouté</string>
+    <string name="demo_failed">Impossible d’ajouter le trajet de démo</string>
+
+    <string name="action_settings">Réglages</string>
+    <string name="speed_max">max %1$d</string>
+    <string name="chart_no_data">Aucune donnée de vitesse</string>
+</resources>

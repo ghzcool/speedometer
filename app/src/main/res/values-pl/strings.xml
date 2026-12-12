@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">Szukanie GPS</string>
+    <string name="gps_off">Lokalizacja wyłączona</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">Rozpocznij przejazd</string>
+    <string name="action_stop_trip">Zakończ przejazd</string>
+    <string name="recording_badge">Nagrywanie</string>
+
+    <string name="trips_title">Przejazdy</string>
+    <string name="trips_empty_title">Brak przejazdów</string>
+    <string name="trips_empty_hint">Dotknij „Rozpocznij przejazd”, aby zapisać pierwszą trasę.</string>
+    <string name="trips_close">Zamknij</string>
+    <string name="action_delete">Usuń</string>
+    <string name="delete_title">Usunąć ten przejazd?</string>
+    <string name="delete_message">Trasa i wszystkie dane przejazdu zostaną trwale usunięte.</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_back">Wstecz</string>
+    <string name="trip_points">%1$d pkt</string>
+
+    <string name="details_title">Przejazd</string>
+    <string name="stat_distance">Dystans</string>
+    <string name="stat_duration">Czas</string>
+    <string name="stat_avg_speed">Średnia prędkość</string>
+    <string name="stat_max_speed">Maks. prędkość</string>
+    <string name="stat_moving_time">Czas w ruchu</string>
+    <string name="stat_stopped_time">Czas postoju</string>
+    <string name="chart_title">Prędkość</string>
+
+    <string name="export_gpx">Eksportuj GPX</string>
+    <string name="export_share_title">Udostępnij trasę</string>
+    <string name="export_save">Zapisz do pliku</string>
+    <string name="export_share">Udostępnij</string>
+    <string name="export_saved">GPX zapisano</string>
+    <string name="export_failed">Nie udało się wyeksportować trasy</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">Wymagany dostęp do lokalizacji</string>
+    <string name="permission_message">Prędkościomierz mierzy prędkość i zapisuje trasę na podstawie GPS. Bez dostępu do lokalizacji nie może działać.</string>
+    <string name="permission_grant">Zezwól na lokalizację</string>
+    <string name="permission_settings">Otwórz ustawienia</string>
+    <string name="location_off_message">Włącz usługi lokalizacji na urządzeniu, aby mierzyć prędkość.</string>
+    <string name="permission_denied_message">Dostęp do lokalizacji jest zablokowany. Włącz go dla aplikacji Speedometer w ustawieniach systemowych.</string>
+
+    <string name="notification_channel_live">Prędkościomierz</string>
+    <string name="notification_channel_trip">Zapis przejazdu</string>
+    <string name="notification_live_title">Prędkościomierz działa</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">Oczekiwanie na GPS</string>
+    <string name="notification_trip_title">Zapis przejazdu</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">Oczekiwanie na GPS · %1$s km</string>
+    <string name="notification_action_stop">Zakończ</string>
+    <string name="notification_trip_saved">Przejazd zapisany</string>
+
+    <string name="error_location_permission">Wymagane pozwolenie na lokalizację</string>
+    <string name="error_location_unavailable">Lokalizacja jest niedostępna</string>
+    <string name="error_save_trip">Nie udało się zapisać przejazdu</string>
+    <string name="error_no_gps_data">Nie zapisano przejazdu: brak danych GPS</string>
+
+    <string name="demo_add">Dodaj przejazd demo</string>
+    <string name="demo_added">Dodano przejazd demo</string>
+    <string name="demo_failed">Nie udało się dodać przejazdu demo</string>
+
+    <string name="action_settings">Ustawienia</string>
+    <string name="speed_max">maks. %1$d</string>
+    <string name="chart_no_data">Brak danych o prędkości</string>
+</resources>

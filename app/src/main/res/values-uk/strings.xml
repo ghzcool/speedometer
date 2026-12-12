@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">Пошук GPS</string>
+    <string name="gps_off">Геолокацію вимкнено</string>
+    <string name="gps_accuracy">±%1$d м</string>
+
+    <string name="action_start_trip">Почати замір</string>
+    <string name="action_stop_trip">Завершити замір</string>
+    <string name="recording_badge">Триває замір</string>
+
+    <string name="trips_title">Заміри</string>
+    <string name="trips_empty_title">Замірів ще немає</string>
+    <string name="trips_empty_hint">Натисніть «Почати замір», щоб записати перший маршрут.</string>
+    <string name="trips_close">Закрити</string>
+    <string name="action_delete">Видалити</string>
+    <string name="delete_title">Видалити цей замір?</string>
+    <string name="delete_message">Маршрут і всі дані заміру буде видалено остаточно.</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_back">Назад</string>
+    <string name="trip_points">%1$d точ.</string>
+
+    <string name="details_title">Замір</string>
+    <string name="stat_distance">Дистанція</string>
+    <string name="stat_duration">Тривалість</string>
+    <string name="stat_avg_speed">Середня швидкість</string>
+    <string name="stat_max_speed">Макс. швидкість</string>
+    <string name="stat_moving_time">У русі</string>
+    <string name="stat_stopped_time">Стоянки</string>
+    <string name="chart_title">Швидкість</string>
+
+    <string name="export_gpx">Експорт GPX</string>
+    <string name="export_share_title">Поділитися маршрутом</string>
+    <string name="export_save">Зберегти у файл</string>
+    <string name="export_share">Поділитися</string>
+    <string name="export_saved">GPX збережено</string>
+    <string name="export_failed">Не вдалося експортувати маршрут</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">Потрібен доступ до геолокації</string>
+    <string name="permission_message">Спідометр вимірює швидкість і записує маршрут за даними GPS. Без доступу до місцеположення це неможливо.</string>
+    <string name="permission_grant">Дозволити геолокацію</string>
+    <string name="permission_settings">Відкрити налаштування</string>
+    <string name="location_off_message">Увімкніть геолокацію на пристрої, щоб вимірювати швидкість.</string>
+    <string name="permission_denied_message">Доступ до геолокації заборонено. Дозвольте його для «Спідометра» в системних налаштуваннях.</string>
+
+    <string name="notification_channel_live">Спідометр</string>
+    <string name="notification_channel_trip">Запис маршруту</string>
+    <string name="notification_live_title">Спідометр працює</string>
+    <string name="notification_live_text">%1$s км/год</string>
+    <string name="notification_live_waiting">Очікування GPS</string>
+    <string name="notification_trip_title">Триває замір</string>
+    <string name="notification_trip_text">%1$s км/год · %2$s км</string>
+    <string name="notification_trip_waiting">Очікування GPS · %1$s км</string>
+    <string name="notification_action_stop">Завершити</string>
+    <string name="notification_trip_saved">Замір збережено</string>
+
+    <string name="error_location_permission">Немає дозволу на геолокацію</string>
+    <string name="error_location_unavailable">Геолокація недоступна</string>
+    <string name="error_save_trip">Не вдалося зберегти замір</string>
+    <string name="error_no_gps_data">Замір не збережено: немає даних GPS</string>
+
+    <string name="demo_add">Додати демо-замір</string>
+    <string name="demo_added">Демо-замір додано</string>
+    <string name="demo_failed">Не вдалося додати демо-замір</string>
+
+    <string name="action_settings">Налаштування</string>
+    <string name="speed_max">макс %1$d</string>
+    <string name="chart_no_data">Немає даних про швидкість</string>
+</resources>

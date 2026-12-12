@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">正在搜索 GPS</string>
+    <string name="gps_off">定位已关闭</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">开始记录</string>
+    <string name="action_stop_trip">结束行程</string>
+    <string name="recording_badge">记录中</string>
+
+    <string name="trips_title">行程</string>
+    <string name="trips_empty_title">暂无行程</string>
+    <string name="trips_empty_hint">点击“开始记录”保存第一条路线。</string>
+    <string name="trips_close">关闭</string>
+    <string name="action_delete">删除</string>
+    <string name="delete_title">删除此行程？</string>
+    <string name="delete_message">路线和全部行程数据将被永久删除。</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_back">返回</string>
+    <string name="trip_points">%1$d 个点</string>
+
+    <string name="details_title">行程</string>
+    <string name="stat_distance">距离</string>
+    <string name="stat_duration">时长</string>
+    <string name="stat_avg_speed">平均速度</string>
+    <string name="stat_max_speed">最高速度</string>
+    <string name="stat_moving_time">行驶时间</string>
+    <string name="stat_stopped_time">停留时间</string>
+    <string name="chart_title">速度</string>
+
+    <string name="export_gpx">导出 GPX</string>
+    <string name="export_share_title">分享路线</string>
+    <string name="export_save">保存到文件</string>
+    <string name="export_share">分享</string>
+    <string name="export_saved">GPX 已保存</string>
+    <string name="export_failed">无法导出路线</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">需要定位权限</string>
+    <string name="permission_message">速度计通过 GPS 测量速度并记录路线，没有定位权限将无法使用。</string>
+    <string name="permission_grant">允许定位</string>
+    <string name="permission_settings">打开设置</string>
+    <string name="location_off_message">请开启设备定位服务以测量速度。</string>
+    <string name="permission_denied_message">定位权限已被拒绝。请在系统设置中为 Speedometer 开启。</string>
+
+    <string name="notification_channel_live">Speedometer</string>
+    <string name="notification_channel_trip">行程记录</string>
+    <string name="notification_live_title">速度计正在运行</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">正在等待 GPS</string>
+    <string name="notification_trip_title">正在记录行程</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">等待 GPS · %1$s km</string>
+    <string name="notification_action_stop">结束</string>
+    <string name="notification_trip_saved">行程已保存</string>
+
+    <string name="error_location_permission">需要定位权限</string>
+    <string name="error_location_unavailable">定位不可用</string>
+    <string name="error_save_trip">无法保存行程</string>
+    <string name="error_no_gps_data">行程未保存：没有 GPS 数据</string>
+
+    <string name="demo_add">添加演示行程</string>
+    <string name="demo_added">已添加演示行程</string>
+    <string name="demo_failed">无法添加演示行程</string>
+
+    <string name="action_settings">设置</string>
+    <string name="speed_max">最高 %1$d</string>
+    <string name="chart_no_data">无速度数据</string>
+</resources>

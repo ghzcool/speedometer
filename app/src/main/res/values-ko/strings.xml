@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">GPS 검색 중</string>
+    <string name="gps_off">위치 서비스가 꺼져 있음</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">주행 기록 시작</string>
+    <string name="action_stop_trip">주행 종료</string>
+    <string name="recording_badge">기록 중</string>
+
+    <string name="trips_title">주행 기록</string>
+    <string name="trips_empty_title">아직 주행 기록이 없습니다</string>
+    <string name="trips_empty_hint">“주행 기록 시작”을 눌러 첫 경로를 기록하세요.</string>
+    <string name="trips_close">닫기</string>
+    <string name="action_delete">삭제</string>
+    <string name="delete_title">이 주행을 삭제할까요?</string>
+    <string name="delete_message">경로와 모든 주행 데이터가 영구적으로 삭제됩니다.</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_back">뒤로</string>
+    <string name="trip_points">%1$d개 지점</string>
+
+    <string name="details_title">주행</string>
+    <string name="stat_distance">거리</string>
+    <string name="stat_duration">시간</string>
+    <string name="stat_avg_speed">평균 속도</string>
+    <string name="stat_max_speed">최고 속도</string>
+    <string name="stat_moving_time">주행 시간</string>
+    <string name="stat_stopped_time">정지 시간</string>
+    <string name="chart_title">속도</string>
+
+    <string name="export_gpx">GPX 내보내기</string>
+    <string name="export_share_title">경로 공유</string>
+    <string name="export_save">파일로 저장</string>
+    <string name="export_share">공유</string>
+    <string name="export_saved">GPX 저장됨</string>
+    <string name="export_failed">경로를 내보낼 수 없습니다</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">위치 접근 권한이 필요합니다</string>
+    <string name="permission_message">속도계는 GPS로 속도를 측정하고 경로를 기록합니다. 위치 권한이 없으면 작동하지 않습니다.</string>
+    <string name="permission_grant">위치 허용</string>
+    <string name="permission_settings">설정 열기</string>
+    <string name="location_off_message">속도를 측정하려면 기기의 위치 서비스를 켜세요.</string>
+    <string name="permission_denied_message">위치 접근이 거부되었습니다. 시스템 설정에서 Speedometer의 권한을 허용하세요.</string>
+
+    <string name="notification_channel_live">속도계</string>
+    <string name="notification_channel_trip">주행 기록</string>
+    <string name="notification_live_title">속도계 실행 중</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">GPS 대기 중</string>
+    <string name="notification_trip_title">주행 기록 중</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">GPS 대기 중 · %1$s km</string>
+    <string name="notification_action_stop">종료</string>
+    <string name="notification_trip_saved">주행이 저장됨</string>
+
+    <string name="error_location_permission">위치 권한이 필요합니다</string>
+    <string name="error_location_unavailable">위치를 사용할 수 없습니다</string>
+    <string name="error_save_trip">주행을 저장할 수 없습니다</string>
+    <string name="error_no_gps_data">주행이 저장되지 않았습니다: GPS 데이터 없음</string>
+
+    <string name="demo_add">데모 주행 추가</string>
+    <string name="demo_added">데모 주행이 추가됨</string>
+    <string name="demo_failed">데모 주행을 추가할 수 없습니다</string>
+
+    <string name="action_settings">설정</string>
+    <string name="speed_max">최고 %1$d</string>
+    <string name="chart_no_data">속도 데이터 없음</string>
+</resources>

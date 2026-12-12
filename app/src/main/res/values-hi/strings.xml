@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">GPS खोजा जा रहा है</string>
+    <string name="gps_off">लोकेशन बंद है</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">यात्रा शुरू करें</string>
+    <string name="action_stop_trip">यात्रा समाप्त करें</string>
+    <string name="recording_badge">रिकॉर्ड हो रहा है</string>
+
+    <string name="trips_title">यात्राएँ</string>
+    <string name="trips_empty_title">अभी कोई यात्रा नहीं</string>
+    <string name="trips_empty_hint">पहला रूट रिकॉर्ड करने के लिए “यात्रा शुरू करें” दबाएँ।</string>
+    <string name="trips_close">बंद करें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="delete_title">यह यात्रा हटाएँ?</string>
+    <string name="delete_message">रूट और यात्रा का सारा डेटा हमेशा के लिए हट जाएगा।</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_back">वापस</string>
+    <string name="trip_points">%1$d बिंदु</string>
+
+    <string name="details_title">यात्रा</string>
+    <string name="stat_distance">दूरी</string>
+    <string name="stat_duration">अवधि</string>
+    <string name="stat_avg_speed">औसत गति</string>
+    <string name="stat_max_speed">अधिकतम गति</string>
+    <string name="stat_moving_time">चलने का समय</string>
+    <string name="stat_stopped_time">रुकने का समय</string>
+    <string name="chart_title">गति</string>
+
+    <string name="export_gpx">GPX निर्यात करें</string>
+    <string name="export_share_title">रूट साझा करें</string>
+    <string name="export_save">फ़ाइल में सहेजें</string>
+    <string name="export_share">साझा करें</string>
+    <string name="export_saved">GPX सहेजा गया</string>
+    <string name="export_failed">रूट निर्यात नहीं हो सका</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">लोकेशन की अनुमति चाहिए</string>
+    <string name="permission_message">स्पीडोमीटर GPS से गति मापता है और आपका रूट रिकॉर्ड करता है। लोकेशन अनुमति के बिना यह काम नहीं कर सकता।</string>
+    <string name="permission_grant">लोकेशन अनुमति दें</string>
+    <string name="permission_settings">सेटिंग खोलें</string>
+    <string name="location_off_message">गति मापने के लिए डिवाइस पर लोकेशन सेवाएँ चालू करें।</string>
+    <string name="permission_denied_message">लोकेशन की अनुमति अस्वीकृत है। सिस्टम सेटिंग में Speedometer के लिए इसे चालू करें।</string>
+
+    <string name="notification_channel_live">स्पीडोमीटर</string>
+    <string name="notification_channel_trip">यात्रा रिकॉर्डिंग</string>
+    <string name="notification_live_title">स्पीडोमीटर चल रहा है</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">GPS की प्रतीक्षा</string>
+    <string name="notification_trip_title">यात्रा रिकॉर्ड हो रही है</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">GPS की प्रतीक्षा · %1$s km</string>
+    <string name="notification_action_stop">समाप्त</string>
+    <string name="notification_trip_saved">यात्रा सहेजी गई</string>
+
+    <string name="error_location_permission">लोकेशन अनुमति आवश्यक है</string>
+    <string name="error_location_unavailable">लोकेशन उपलब्ध नहीं है</string>
+    <string name="error_save_trip">यात्रा सहेजी नहीं जा सकी</string>
+    <string name="error_no_gps_data">यात्रा सहेजी नहीं गई: GPS डेटा नहीं है</string>
+
+    <string name="demo_add">डेमो यात्रा जोड़ें</string>
+    <string name="demo_added">डेमो यात्रा जोड़ी गई</string>
+    <string name="demo_failed">डेमो यात्रा नहीं जोड़ी जा सकी</string>
+
+    <string name="action_settings">सेटिंग</string>
+    <string name="speed_max">अधिकतम %1$d</string>
+    <string name="chart_no_data">गति डेटा नहीं है</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedometer</string>
+    <string name="app_name_demo">Speedometer Demo</string>
+
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+
+    <string name="gps">GPS</string>
+    <string name="gps_searching">GPS を検索中</string>
+    <string name="gps_off">位置情報がオフです</string>
+    <string name="gps_accuracy">±%1$d m</string>
+
+    <string name="action_start_trip">記録を開始</string>
+    <string name="action_stop_trip">走行を終了</string>
+    <string name="recording_badge">記録中</string>
+
+    <string name="trips_title">走行記録</string>
+    <string name="trips_empty_title">まだ記録がありません</string>
+    <string name="trips_empty_hint">「記録を開始」を押すと最初のルートを記録できます。</string>
+    <string name="trips_close">閉じる</string>
+    <string name="action_delete">削除</string>
+    <string name="delete_title">この走行を削除しますか？</string>
+    <string name="delete_message">ルートと走行のすべてのデータが完全に削除されます。</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_back">戻る</string>
+    <string name="trip_points">%1$d ポイント</string>
+
+    <string name="details_title">走行</string>
+    <string name="stat_distance">距離</string>
+    <string name="stat_duration">時間</string>
+    <string name="stat_avg_speed">平均速度</string>
+    <string name="stat_max_speed">最高速度</string>
+    <string name="stat_moving_time">走行時間</string>
+    <string name="stat_stopped_time">停止時間</string>
+    <string name="chart_title">速度</string>
+
+    <string name="export_gpx">GPX を書き出す</string>
+    <string name="export_share_title">ルートを共有</string>
+    <string name="export_save">ファイルに保存</string>
+    <string name="export_share">共有</string>
+    <string name="export_saved">GPX を保存しました</string>
+    <string name="export_failed">ルートを書き出せませんでした</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+
+    <string name="permission_title">位置情報の許可が必要です</string>
+    <string name="permission_message">スピードメーターは GPS で速度を測り、ルートを記録します。位置情報の許可がないと動作しません。</string>
+    <string name="permission_grant">位置情報を許可</string>
+    <string name="permission_settings">設定を開く</string>
+    <string name="location_off_message">速度を測るには、端末の位置情報サービスをオンにしてください。</string>
+    <string name="permission_denied_message">位置情報の許可が拒否されています。システム設定で Speedometer に許可してください。</string>
+
+    <string name="notification_channel_live">スピードメーター</string>
+    <string name="notification_channel_trip">走行の記録</string>
+    <string name="notification_live_title">スピードメーター実行中</string>
+    <string name="notification_live_text">%1$s km/h</string>
+    <string name="notification_live_waiting">GPS を待機中</string>
+    <string name="notification_trip_title">走行を記録中</string>
+    <string name="notification_trip_text">%1$s km/h · %2$s km</string>
+    <string name="notification_trip_waiting">GPS 待機中 · %1$s km</string>
+    <string name="notification_action_stop">終了</string>
+    <string name="notification_trip_saved">走行を保存しました</string>
+
+    <string name="error_location_permission">位置情報の許可が必要です</string>
+    <string name="error_location_unavailable">位置情報を利用できません</string>
+    <string name="error_save_trip">走行を保存できませんでした</string>
+    <string name="error_no_gps_data">走行は保存されませんでした：GPS データがありません</string>
+
+    <string name="demo_add">デモ走行を追加</string>
+    <string name="demo_added">デモ走行を追加しました</string>
+    <string name="demo_failed">デモ走行を追加できませんでした</string>
+
+    <string name="action_settings">設定</string>
+    <string name="speed_max">最高 %1$d</string>
+    <string name="chart_no_data">速度データがありません</string>
+</resources>
